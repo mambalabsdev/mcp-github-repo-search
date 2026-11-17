@@ -1,0 +1,33 @@
+{
+  "name": "mcp-github-repo-search",
+  "displayName": "GitHub Repository Search",
+  "version": "1.0.0",
+  "description": "MCP server for GitHub Repository Search. Public GitHub repositories by keyword, language, topic, and stars on the official API. Runs on Apify. Clay-ready output.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com"
+  },
+  "homepage": "https://mambabuilt.com",
+  "repository": "https://github.com/mambalabsdev/mcp-github-repo-search",
+  "license": "MIT",
+  "category": "productivity",
+  "tags": [
+    "github",
+    "github search",
+    "repository search",
+    "open source",
+    "developer tools",
+    "github api"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "github",
+    "github search",
+    "repository search",
+    "open source",
+    "developer tools",
+    "github api"
+  ],
+  "mcpServers": ".mcp.json"
+}

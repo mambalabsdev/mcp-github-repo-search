@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "mamba-github-repo-search": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-github-repo-search"
+      ],
+      "env": {
+        "APIFY_TOKEN": "your-apify-token"
+      }
+    }
+  }
+}
