@@ -1,7 +1,7 @@
 {
   "name": "mcp-github-repo-search",
   "displayName": "GitHub Repository Search",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MCP server for GitHub Repository Search. Public GitHub repositories by keyword, language, topic, and stars on the official API. Runs on Apify. Clay-ready output.",
   "author": {
     "name": "Mamba Labs",
