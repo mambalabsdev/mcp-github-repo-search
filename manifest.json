@@ -1,7 +1,7 @@
 {
   "manifest_version": "0.3",
   "name": "mcp-github-repo-search",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "MCP server for GitHub Repository Search. Public GitHub repositories by keyword, language, topic, and stars on the official API. Runs on Apify. Clay-ready output.",
   "author": {
     "name": "Mamba Labs"

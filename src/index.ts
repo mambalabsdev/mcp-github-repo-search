@@ -214,7 +214,7 @@ server.registerTool(
       "Give search phrases and filters (language, topics, star range, created or pushed date). Returns one row per public GitHub repository from GitHub's official search API: full name, owner, description, language, topics, stars, forks, open issues, license, created, updated, and pushed dates. Optional GitHub token for higher limits. Pay per event on Apify: 0.0025 USD per repository row.",
     annotations: {
       title: "Search GitHub repositories by keyword, language, topic, and stars",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,
