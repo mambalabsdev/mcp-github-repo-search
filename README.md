@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs GitHub Repository Search actor on Apify. Public GitHub repositories by keyword, language, topic, and stars.
 
+![GitHub Repository Search output sample](docs/screenshots/github-repo-search.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
