@@ -90,6 +90,7 @@ Every buyer facing input of the actor. Omitted inputs take the actor's own defau
 | `include_archived` | boolean | no | no (default) leaves archived, read only repositories out. yes keeps them. |
 | `extra_qualifiers` | string | no | Advanced. Any other GitHub search qualifiers, added as written, for example license:mit in:readme or user:apify. See docs.github.com/en/search-github/searching-on-github/searching-for-repositories. |
 | `max_repos_per_search` | number | no | Stop each search after this many repository rows. Default 100. GitHub returns at most 1,000 per search. |
+| `track_stars` | string | no | yes or no (default). yes keeps each repo's stars and forks in a key-value store in your own Apify account, and the next run that returns the repo fills stars_previous, stars_delta, stars_delta_pct, and forks_delta. The price is the same. |
 | `github_token` | string | no | Optional. Your own GitHub personal access token; it needs no scopes for public repositories. With it the run makes 30 searches a minute instead of 10. It is stored encrypted by Apify, sent only to api.github.com, and never written to a row or a log. |
 | `max_charge_usd` | string | no | Stop the run before its charges pass this amount in USD. Empty for no cap beyond the one set in Apify. |
 

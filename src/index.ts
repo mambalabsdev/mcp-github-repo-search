@@ -211,7 +211,7 @@ server.registerTool(
   {
     title: "Search GitHub repositories by keyword, language, topic, and stars",
     description:
-      "Give search phrases and filters (language, topics, star range, created or pushed date). Returns one row per public GitHub repository from GitHub's official search API: full name, owner, description, language, topics, stars, forks, open issues, license, created, updated, and pushed dates. Optional GitHub token for higher limits. Pay per event on Apify: 0.0025 USD per repository row.",
+      "Give search phrases and filters (language, topics, star range, created or pushed date). Returns one row per public GitHub repository from GitHub's official search API: full name, owner, description, language, topics, stars, forks, open issues, license, created, updated, and pushed dates. Optional GitHub token for higher limits. Pay per event on Apify: 0.0025 USD per repository row. Every row also carries stars_per_month, days_since_push, and maintenance_status (active, slowing, stale, archived).",
     annotations: {
       title: "Search GitHub repositories by keyword, language, topic, and stars",
       readOnlyHint: false,
@@ -232,6 +232,7 @@ server.registerTool(
       include_archived: z.boolean().optional().describe("no (default) leaves archived, read only repositories out. yes keeps them."),
       extra_qualifiers: z.string().optional().describe("Advanced. Any other GitHub search qualifiers, added as written, for example license:mit in:readme or user:apify. See docs.github.com/en/search-github/searching-on-github/searching-for-repositories."),
       max_repos_per_search: z.number().optional().describe("Stop each search after this many repository rows. Default 100. GitHub returns at most 1,000 per search."),
+      track_stars: z.string().optional().describe("yes or no (default). yes keeps each repo's stars and forks in a key-value store in your own Apify account, and the next run that returns the repo fills stars_previous, stars_delta, stars_delta_pct, and forks_delta. The price is the same."),
       github_token: z.string().optional().describe("Optional. Your own GitHub personal access token; it needs no scopes for public repositories. With it the run makes 30 searches a minute instead of 10. It is stored encrypted by Apify, sent only to api.github.com, and never written to a row or a log."),
       max_charge_usd: z.string().optional().describe("Stop the run before its charges pass this amount in USD. Empty for no cap beyond the one set in Apify."),
     },
